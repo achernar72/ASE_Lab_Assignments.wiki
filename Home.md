@@ -1,0 +1,3 @@
+# lab-1 assignment ASE
+## UML DIAGRAM FOR THE CHAT APPLICATION
+
