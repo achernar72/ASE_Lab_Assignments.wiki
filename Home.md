@@ -8,3 +8,10 @@
 
 ### cloning the document and source folders from the local repository to the remote repository.
 ![clone1](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab1/Documentation/clone1.PNG)
+### cloning from the remote to local repository
+https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab1/Documentation/clone2.PNG
+### the analytical graphs of the all milestones
+![1](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab1/Documentation/1.PNG)
+![2](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab1/Documentation/2.PNG)
+![3](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab1/Documentation/3.PNG)
+
