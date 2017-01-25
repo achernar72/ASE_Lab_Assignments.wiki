@@ -20,3 +20,6 @@ https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab1/Documentation
 
 ### issues cleared
 ![issuescleared](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab1/Documentation/ISSUE%20CLEARED.PNG)
+
+### milestone for the projects
+![milesstone](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab1/Documentation/milestones.PNG)
