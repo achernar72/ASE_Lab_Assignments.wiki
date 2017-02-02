@@ -10,4 +10,18 @@
 ![maps](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab2/documentation/geographical%20location.PNG)
 
 
+# screenshots of the html application page
+## screenshot1
+### login page
+![login](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab2/documentation/login%20page.PNG)
+
+## screenshot2
+### registraion page where username ,mail id,password,password match are mandatory.
+![registerform](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab2/documentation/register%20page.PNG)
+
+## screenshot3
+### using google map Api key and weather Api key
+![api](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab2/documentation/UsingGoogleApi.PNG)
+
+
 
