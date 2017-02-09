@@ -29,4 +29,9 @@
 * ### when you enter the place and coffee in the text boxes it will shows the restaurants that have the coffee availability and it will also provide the coffee review by using the four square API and Alchemy API.
 ![QUERY](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab3/Documentation/query%20entering%20the%20search%20shop%20and%20place.PNG) 
 
+* ### Logout button which will logout from the page and redirects to the login page![logout](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab3/Documentation/logout.PNG)
+
+![login](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab3/Documentation/loginPage.PNG)
+![thankyou](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjdjPLAhILSAhWj24MKHQoRAVAQjRwIBw&url=https%3A%2F%2Fwww.freelancer.com%2Fcontest%2FI-need-some-Graphic-Design-for-customized-image-of-minion-64260-byentry-2544992.html&psig=AFQjCNEeTfzh7GGpl3AtdzSYOEiXPEV-ZA&ust=1486696038589015)
+
 
