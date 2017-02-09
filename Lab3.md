@@ -20,5 +20,13 @@
 * ### the login by using the Facebook calling the Facebook AP
 ![facebook](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab3/Documentation/loginwithFacebookPage.PNG)
 
+* ### if we enter the user name and password "avi" then only it will redirected to the homepage.
+![password](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab3/Documentation/wrong%20password%20dialog.PNG)
+
+* ### HomePage
+![homepage](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab3/Documentation/home%20page.PNG)
+
+* ### when you enter the place and coffee in the text boxes it will shows the restaurants that have the coffee availability and it will also provide the coffee review by using the four square API and Alchemy API.
+![QUERY](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab3/Documentation/query%20entering%20the%20search%20shop%20and%20place.PNG) 
 
 
