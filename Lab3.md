@@ -32,6 +32,5 @@
 * ### Logout button which will logout from the page and redirects to the login page![logout](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab3/Documentation/logout.PNG)
 
 ![login](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab3/Documentation/loginPage.PNG)
-![thankyou](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjdjPLAhILSAhWj24MKHQoRAVAQjRwIBw&url=https%3A%2F%2Fwww.freelancer.com%2Fcontest%2FI-need-some-Graphic-Design-for-customized-image-of-minion-64260-byentry-2544992.html&psig=AFQjCNEeTfzh7GGpl3AtdzSYOEiXPEV-ZA&ust=1486696038589015)
-
+![thankyou](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab3/Documentation/thank%20you.jpg)
 
