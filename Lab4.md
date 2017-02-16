@@ -1,2 +1,21 @@
-# Lab4 ASSIGNMENT
+# Lab4 ASSIGNMENT Android studio
+## Login PAGE
+
+
+###  ![lOGINpaGE](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/Lab4/Documentation/login%20page.PNG)
+
+## Registration form
+
+
+
+### ![Registration](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/Lab4/Documentation/registration%20page.PNG)
+
+
+## Home page
+
+### when you click the speak now button it will automatically covert into the text
+![homepage](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/Lab4/Documentation/application%20area.PNG)
+
+
+
 ![using Api](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/Lab4/Documentation/api%20key.PNG)
