@@ -2,11 +2,12 @@
 ## ADVANCED SOFTWARE ENGINEERING
 
 
-### LOGIN PAGE           
+### LOGIN PAGE 
+![login](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab5/Documentation/loginpage.PNG)          
 ### REGISTRATION PAGE
 ![RP](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab5/Documentation/registration%20page.PNG)  
 ### ADDING PHOTOS
-![PIC](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab5/Documentation/registration%20page.PNG)     
+![addpic](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab5/Documentation/add%20pic.PNG)  
 ### ADDING FROM THE GALLERY
 ![GALLERY](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab5/Documentation/add%20from%20gallery.PNG)   
 ### SNAP USING CAMERA
