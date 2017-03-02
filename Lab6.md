@@ -8,3 +8,13 @@
 ## the game world
 ![jul](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab6/Documnetation/image3.jpeg)
 
+# ANDROID WEAR
+## application beginning
+![wear](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab6/Documnetation/Capture.PNG)
+
+# launching the app
+![iko](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab6/Documnetation/unnamed.png)
+
+
+
+
