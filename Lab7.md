@@ -19,4 +19,7 @@
 
 ## cash payment method
 ![payment](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab7/Documentation/cash%20payment%20method.PNG)
-### 
+### unit testing using karma config -js
+![testing](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab7/Documentation/testing.PNG)
+### testing the controller js files
+![unit](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab7/Documentation/unit%20testing%20on%20the%20controller%20.js)
