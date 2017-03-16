@@ -35,4 +35,35 @@
 ### payment
 ![](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/payment.PNG)
 
+## yslow for introduction page
+![introduce](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/yslowintroducepage.PNG)
+## yslow details for introduce page
+![detail intro](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/for%20introduce%20page.PNG)
+## yslow for registration page
+![registerpage](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/yslowregisterpage.PNG)
+## yslow registration page details
+![registeration](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/detail%20yslow%20for%20registration%20page.PNG)
+## yslow for signup page
+![login](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/loginyslow.PNG)
+## yslow detail for signup page
+![login](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/detailyslow%20for%20login%20page.PNG)
+## yslow for home page
+![hmepage](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/detailyslow%20for%20homepage.PNG)
+## yslow detail for home page
+![menu](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/for%20menu.PNG)
+
+## yslow for payment
+![payment](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/for%20payment%20method.PNG)
+## yslow for map
+![map](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/for%20map%20api.PNG)
+
+## yslow for checkout
+![checkout](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/for%20checkoutyslow.PNG)
+
+## yslow for profile
+![proile](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/for%20profile%20yslow.PNG)
+
+
+
+
 
