@@ -64,6 +64,18 @@
 ![proile](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/yslow/for%20profile%20yslow.PNG)
 
 
+# Application frame work Intorduce page
+![introduction page](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/step5.PNG)
+# registration page
+![register page](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/step6.PNG)
+# registering page sucess used the firebase as data base
+![sucess](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/step7.PNG) 
+# sigin in
+![sigin](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/step8.PNG)
+# runnin yslow
+![](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab8/Documentation/step9.PNG)
+
+
 
 
 
