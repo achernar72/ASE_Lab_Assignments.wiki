@@ -21,7 +21,7 @@ As well in the application i have used the four square api to find out the revie
 ## added the node interpreter to execute in the webstorm itself
 ![l](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab9/Documentation/screenshot1.png)
 
-## used the node.js and installed the express frame work to create the REST services.
+## used the node.js and installed the express frame work to create the REST services.BY using the command$ sudo npm install express -- save for the express framework
 ![0](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab9/Documentation/screenshot2.png)
 ![images](https://github.com/achernar72/ASE_Lab_Assignments/blob/master/lab9/Documentation/1lab9.png)
 
